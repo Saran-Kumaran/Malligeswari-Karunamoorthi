@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cosmic Whispers Healing | Spiritual Life Coach</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Montserrat', sans-serif;
+        background-color: #0a0612;
+        color: #e5e7eb;
+        overflow-x: hidden;
+        scroll-behavior: smooth;
+      }
+      h1, h2, h3, .cinzel {
+        font-family: 'Cinzel', serif;
+      }
+      .glass {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      @keyframes breathe {
+        0%, 100% { transform: scale(1); opacity: 0.9; }
+        50% { transform: scale(1.03); opacity: 1; }
+      }
+      .animate-breathe {
+        animation: breathe 5s ease-in-out infinite;
+      }
+      @keyframes glow {
+        0%, 100% { text-shadow: 0 0 10px rgba(157, 78, 221, 0.4); }
+        50% { text-shadow: 0 0 20px rgba(157, 78, 221, 0.8), 0 0 30px rgba(157, 78, 221, 0.4); }
+      }
+      .animate-glow {
+        animation: glow 3s ease-in-out infinite;
+      }
+      @keyframes scaleOut {
+        from { transform: scale(1); }
+        to { transform: scale(1.15); }
+      }
+      .animate-scale-out {
+        animation: scaleOut 20s linear infinite alternate;
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+      }
+      .animate-float {
+        animation: float 8s ease-in-out infinite;
+      }
+      
+      /* Missing Keyframes Added */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes scaleIn {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+      }
+      @keyframes slideIn {
+        from { opacity: 0; transform: translateX(50px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+
+      /* Rotating Galaxy Animation */
+      @keyframes spin-slow {
+        from { transform: translate(-50%, -50%) rotate(0deg); }
+        to { transform: translate(-50%, -50%) rotate(360deg); }
+      }
+      .animate-spin-slow {
+        animation: spin-slow 240s linear infinite;
+      }
+
+      /* Unique Service Animations (Triggers on Scroll) */
+      @keyframes reveal-0 { from { opacity: 0; transform: translateY(15px); filter: blur(5px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
+      @keyframes reveal-1 { from { opacity: 0; letter-spacing: 0.5em; } to { opacity: 1; letter-spacing: normal; } }
+      @keyframes reveal-2 { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+      @keyframes reveal-3 { from { opacity: 0; transform: skewX(-5deg); } to { opacity: 1; transform: skewX(0); } }
+      @keyframes reveal-4 { from { opacity: 0; transform: rotate(-2deg); } to { opacity: 1; transform: rotate(0); } }
+      @keyframes reveal-5 { from { opacity: 0; text-shadow: 0 0 30px #8b5cf6; } to { opacity: 1; text-shadow: 0 0 0px transparent; } }
+      @keyframes reveal-6 { from { opacity: 0; transform: translateX(-15px); } to { opacity: 1; transform: translateX(0); } }
+      @keyframes reveal-7 { from { opacity: 0; transform: translateX(15px); } to { opacity: 1; transform: translateX(0); } }
+      @keyframes reveal-8 { from { opacity: 0; filter: brightness(3); } to { opacity: 1; filter: brightness(1); } }
+      @keyframes reveal-9 { from { opacity: 0; transform: perspective(500px) rotateX(10deg); } to { opacity: 1; transform: perspective(500px) rotateX(0); } }
+      @keyframes reveal-10 { from { opacity: 0; word-spacing: 1em; } to { opacity: 1; word-spacing: normal; } }
+      @keyframes reveal-11 { from { opacity: 0; filter: contrast(0); } to { opacity: 1; filter: contrast(1); } }
+      @keyframes reveal-12 { from { opacity: 0; transform: translateY(-15px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes reveal-13 { from { opacity: 0; filter: hue-rotate(90deg); } to { opacity: 1; filter: hue-rotate(0); } }
+      @keyframes reveal-14 { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+      @keyframes reveal-15 { from { opacity: 0; transform: scale(1.05); } to { opacity: 1; transform: scale(1); } }
+      @keyframes reveal-16 { from { opacity: 0; filter: grayscale(1); } to { opacity: 1; filter: grayscale(0); } }
+      @keyframes reveal-17 { from { opacity: 0; transform: rotateY(15deg); } to { opacity: 1; transform: rotateY(0); } }
+      @keyframes reveal-18 { from { opacity: 0; transform: translateY(5px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+      @keyframes reveal-19 { from { opacity: 0; filter: saturate(0); } to { opacity: 1; filter: saturate(1); } }
+      @keyframes reveal-20 { from { opacity: 0; transform: translateX(-5px) translateY(-5px); } to { opacity: 1; transform: translateX(0) translateY(0); } }
+      @keyframes reveal-21 { from { opacity: 0; filter: invert(0.2); } to { opacity: 1; filter: invert(0); } }
+      @keyframes reveal-22 { from { opacity: 0; transform: perspective(1000px) translateZ(-50px); } to { opacity: 1; transform: perspective(1000px) translateZ(0); } }
+
+      .trigger-anim { opacity: 0; }
+      .anim-visible-0 { animation: reveal-0 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .anim-visible-1 { animation: reveal-1 1.8s ease-out forwards; }
+      .anim-visible-2 { animation: reveal-2 1.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards; }
+      .anim-visible-3 { animation: reveal-3 1.2s ease-out forwards; }
+      .anim-visible-4 { animation: reveal-4 1.5s ease-in-out forwards; }
+      .anim-visible-5 { animation: reveal-5 2s linear forwards; }
+      .anim-visible-6 { animation: reveal-6 1.3s cubic-bezier(0.23, 1, 0.32, 1) forwards; }
+      .anim-visible-7 { animation: reveal-7 1.3s cubic-bezier(0.23, 1, 0.32, 1) forwards; }
+      .anim-visible-8 { animation: reveal-8 1.6s ease-in forwards; }
+      .anim-visible-9 { animation: reveal-9 1.4s ease-out forwards; }
+      .anim-visible-10 { animation: reveal-10 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      .anim-visible-11 { animation: reveal-11 1.5s ease-out forwards; }
+      .anim-visible-12 { animation: reveal-12 1.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
+      .anim-visible-13 { animation: reveal-13 2s ease-in-out forwards; }
+      .anim-visible-14 { animation: reveal-14 1.8s cubic-bezier(0.77, 0, 0.175, 1) forwards; }
+      .anim-visible-15 { animation: reveal-15 1.4s ease-out forwards; }
+      .anim-visible-16 { animation: reveal-16 1.7s ease-in-out forwards; }
+      .anim-visible-17 { animation: reveal-17 1.5s ease-out forwards; }
+      .anim-visible-18 { animation: reveal-18 1.4s ease-in-out forwards; }
+      .anim-visible-19 { animation: reveal-19 1.8s ease-out forwards; }
+      .anim-visible-20 { animation: reveal-20 1.5s ease-out forwards; }
+      .anim-visible-21 { animation: reveal-21 1.6s ease-in-out forwards; }
+      .anim-visible-22 { animation: reveal-22 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "firebase/": "https://esm.sh/firebase@^12.7.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
+    

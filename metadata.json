@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Whispers Healing",
+  "description": "A premium spiritual healing and life coaching platform offering cosmic energy alignment, intuitive guidance, and holistic transformation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
