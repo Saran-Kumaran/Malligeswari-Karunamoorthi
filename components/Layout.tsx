@@ -188,7 +188,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-violet-600/5 blur-[100px] rounded-full -z-10" />
           <div className="max-w-4xl mx-auto glass rounded-[3rem] p-10 md:p-16 border border-white/10 shadow-2xl flex flex-col md:flex-row gap-12 items-center">
             <div className="md:w-1/2 space-y-6">
-              <h2 className="text-3xl md:text-4xl cinzel text-white">Cosmic Inquiries</h2>
+              <h2 className="text-3xl md:text-4xl cinzel text-white">cosmic enquiry</h2>
               <p className="text-gray-400 leading-relaxed">
                 Have a question for the universe or our healers? Send your transmission below. Our cosmic administrators will align with your query and respond shortly.
               </p>
@@ -281,7 +281,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           </div>
           <div>
             <h4 className="font-semibold mb-4 text-violet-400 tracking-wider uppercase text-sm">Sacred Contact</h4>
-            <p className="text-gray-400 text-sm">Celestial Office: Andromeda Blvd, Sector 7</p>
+            <p className="text-gray-400 text-sm">Celestial Office: B.Komarapalayam, Tamil Nadu 7</p>
             <p className="text-gray-400 text-sm mt-2">Email: malligeswarikarunamoorthi@gmail.com</p>
           </div>
         </div>
